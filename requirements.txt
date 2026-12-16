@@ -1,0 +1,7 @@
+opencv-python>=4.8
+numpy
+pillow
+matplotlib
+easyocr>=1.7          # pretrained general OCR (PyTorch)
+fast-alpr[onnx]>=0.4  # brings open-image-models (YOLOv9 plate detector) + fast-plate-ocr
+gradio>=5           # web UI (app.py)
